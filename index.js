@@ -1,4 +1,4 @@
-const  tf = require('@tensorflow/tfjs-node')
+const  tf = require('@tensorflow/tfjs')
 
 // Define a model for linear regression.
 const model = tf.sequential();
